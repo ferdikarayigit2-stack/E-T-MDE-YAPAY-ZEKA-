@@ -1,0 +1,8 @@
+{
+  "name": "Üretken Yapay Zeka Uygulamaları",
+  "description": "Öğrenciler ve öğretmenler için 12 üretken yapay zeka ve yazılım aracının özellikleri, eğitimde kullanım alanları ve adım adım sınıf içi uygulama etkinlikleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
